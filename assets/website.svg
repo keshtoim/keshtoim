@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="56" viewBox="0 0 232 56">
+  <title>Visit my website</title>
+  <defs>
+    <linearGradient id="key" x2="0" y2="100%">
+      <stop stop-color="#343b49"/>
+      <stop offset="1" stop-color="#1c212c"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="230" height="54" rx="14" fill="#10131b" stroke="#596070"/>
+  <rect x="4" y="2" width="224" height="47" rx="11" fill="url(#key)" stroke="#697282"/>
+  <g fill="none" stroke="#9ff6cc" stroke-width="1.6">
+    <circle cx="29" cy="26" r="10"/>
+    <ellipse cx="29" cy="26" rx="4.4" ry="10"/>
+    <path d="M19 26h20"/>
+  </g>
+  <text x="113" y="31" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#f8fafc">Visit my website</text>
+  <rect x="185" y="11" width="30" height="30" rx="8" fill="#9ff6cc"/>
+  <path d="M195 31l10-10m-10 0h10v10" fill="none" stroke="#122b25" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

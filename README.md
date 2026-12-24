@@ -2,7 +2,9 @@
 
 ᕕ( ᐛ )ᕗ
 
-[![Visit my website](https://img.shields.io/badge/Visit%20my%20website-24292f?style=for-the-badge)](https://keshtoim.github.io/info/)
+<p align="center">
+  <a href="https://keshtoim.github.io/info/"><img src="./assets/website.svg" alt="Visit my website" width="232"></a>
+</p>
 
 ### 🐍 Contributions
 <picture>
